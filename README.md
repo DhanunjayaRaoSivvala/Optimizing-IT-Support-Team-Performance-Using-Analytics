@@ -1,8 +1,8 @@
-📊 IT Support Ticket Analysis Dashboard
-🚀 Project Overview
+## 📊 IT Support Ticket Analysis Dashboard
+## 🚀 Project Overview
 This project analyzes IT support ticket data to uncover operational inefficiencies, SLA risks, and performance bottlenecks. The goal is not just visualization, but enabling data-driven decision-making for IT support teams.
 
-🎯 Business Problem
+## 🎯 Business Problem
 
 IT support teams often struggle with:
 
@@ -13,7 +13,7 @@ IT support teams often struggle with:
 3.Lack of visibility into critical issues
 
 4.Inefficient resource allocation
-📁 Dataset Details
+## 📁 Dataset Details
 Sources:
 a)customer_support_tickets.xlsx
 
@@ -50,17 +50,19 @@ Created calculated fields:
 a.SLA Breach Indicator
 b.Resolution Delay
 c.Ticket Aging
-📊 Dashboard Features
-🔹 KPI Metrics
+## 📊 Dashboard Features
+## 🔹 KPI Metrics
     a)Total Tickets
     b)% High & Critical Tickets
     c)SLA Breach Rate
     d)Average Resolution Time
-🔹 Functional Highlights
+    
+## 🔹 Functional Highlights
     a)Conditional formatting to highlight SLA breaches
     b)Interactive filters (priority, status, date)
     c)Drill-down capability for root cause analysis
-📌 Key Insights
+    
+## 📌 Key Insights
 1.49.76% of tickets are High & Critical, exceeding the acceptable threshold of 20% → indicates poor ticket prioritization and potential operational risk
 
 2.SLA breach rate is significantly high, highlighting inefficiencies in response and resolution workflows
@@ -68,7 +70,8 @@ c.Ticket Aging
 3.Ticket volume spikes observed on specific days, suggesting mismatch between workload and resource allocation
 
 4.Long resolution times concentrated in high-priority tickets, indicating escalation or handling inefficiencies
-💡 Business Impact
+
+## 💡 Business Impact
 1.Identified SLA compliance gaps, enabling targeted process improvements
 
 2.Provided insights for resource reallocation during peak periods
